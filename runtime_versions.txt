@@ -1,0 +1,19 @@
+source_env: tbct_rad
+source_python: 3.10.20
+source_torch: 2.5.1+cu121
+source_torchvision: 0.20.1+cu121
+source_numpy: 2.2.6
+source_pandas: 2.3.3
+source_scikit_learn: 1.7.2
+source_pillow: 11.3.0
+source_tqdm: 4.67.3
+
+portable_env_target: tbct_rad_portable
+portable_python: 3.10
+portable_torch: 2.5.1
+portable_torchvision: 0.20.1
+portable_numpy: 2.2.6
+portable_pandas: 2.3.3
+portable_scikit_learn: 1.7.2
+portable_pillow: 11.3.0
+portable_tqdm: 4.67.3
